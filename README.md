@@ -9,11 +9,11 @@ Sometimes I [write](https://serhiisoldatov.dev) about things I run into at work.
 
 
 ## 📝 Latest Blog Posts
+[Whack-a-mole with secrets in an MCP answer](https://serhiisoldatov.dev/blog/redacting-secrets-in-mcp-tool-output/)\
 [Stop the query, not just the wait](https://serhiisoldatov.dev/blog/postgres-timeouts-for-mcp-tool-calls/)\
 [Postgres in CI doesn't need to survive a crash](https://serhiisoldatov.dev/blog/postgres-fsync-off-in-ci/)\
 [Which workspace does an MCP tool run in?](https://serhiisoldatov.dev/blog/mcp-server-multiple-workspaces/)\
-[A cheaper way to show a total count in MCP list tools](https://serhiisoldatov.dev/blog/capped-count-for-mcp-list-tools/)\
-[Decomposing hardcoded roles: rewriting access control in a Django app without breaking customers](https://serhiisoldatov.dev/blog/decomposing-hardcoded-roles/)
+[A cheaper way to show a total count in MCP list tools](https://serhiisoldatov.dev/blog/capped-count-for-mcp-list-tools/)
 
 ## 🔐 Enterprise SSO Series
 [From Django Library to AWS Cognito: My Journey Building Enterprise SSO](https://serhiisoldatov.dev/blog/django-enterprise-sso-with-aws-cognito/)\
